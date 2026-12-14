@@ -22,6 +22,6 @@ AI tutoring was great for understanding core mental models, but checking the off
 ### 🛠️ Skills Gained
 Full-stack Next.js App Router architecture, Server vs. Client Component boundaries, REST API validation & error handling, atomic file persistence, and end-to-end verification.
 
-🔗 **GitHub Repository:** https://github.com/dharinendra2005/Task-20-Learn-New-Framework-Fast
+🔗 **GitHub Repository:** https://github.com/dharinendra2005/Task_20_Learn_New_Framework_Fast
 
 #NextJS #FullStackDevelopment #React #TypeScript #WebDevelopment #SoftwareEngineering #Internship #ContinuousLearning #BuildInPublic
